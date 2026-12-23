@@ -1,0 +1,88 @@
+.achievements-container {
+  padding: 60px 20px;
+  background: linear-gradient(to bottom, #e9ecef, #f8f9fa);
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.achievement-card {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(0, 123, 255, 0.1);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.achievement-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, rgba(0, 123, 255, 0.1) 0%, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  z-index: 0;
+  transform: scale(0.8);
+}
+
+.achievement-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 123, 255, 0.15);
+}
+
+.achievement-card:hover::before {
+  opacity: 1;
+  transform: scale(1.5);
+}
+
+.achievement-icon {
+  font-size: 2.5rem;
+  color: #007bff;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.achievement-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 10px 0;
+  color: #333;
+  position: relative;
+  z-index: 1;
+}
+
+.achievement-description {
+  font-size: 1.1rem;
+  color: #666;
+  line-height: 1.5;
+  position: relative;
+  z-index: 1;
+  flex-grow: 1;
+}
+
+@media (max-width: 768px) {
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .achievement-card {
+    padding: 20px;
+  }
+}

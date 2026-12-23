@@ -1,0 +1,147 @@
+.team-card {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: white;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  margin: 0;
+  cursor: pointer;
+  position: relative;
+  will-change: transform;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  color: #ffffff;
+}
+
+/* No hover styles here as they're handled by GSAP */
+
+.team-card-image {
+  height: 0;
+  padding-bottom: 75%; /* Aspect ratio 4:3 */
+  overflow: hidden;
+  position: relative;
+}
+
+.team-card-image img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.team-card:hover .team-card-image img {
+  transform: scale(1.05);
+}
+
+.team-card-content {
+  padding: 1.5rem;
+  position: relative;
+}
+
+.team-member-name {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.team-member-position {
+  margin: 0 0 1rem;
+  font-size: clamp(0.8rem, 1.5vw, 0.95rem);
+  font-weight: 600;
+  color: #3498db;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 1.2;
+}
+
+.team-member-description {
+  margin: 0 0 1.5rem;
+  font-size: clamp(0.8rem, 1.5vw, 0.95rem);
+  line-height: 1.6;
+  color: #555;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.team-member-info {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 0.5rem;
+  border-top: 1px solid #eee;
+  padding-top: 0.75rem;
+}
+
+.join-date {
+  font-size: clamp(0.7rem, 1.2vw, 0.8rem);
+  color: #888;
+  font-style: italic;
+}
+
+.name-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.name-container h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.linkedin-icon {
+  color: #ffffff;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #205c97;
+  border: 1px solid #e0e0e0;
+}
+
+.linkedin-icon:hover {
+  color: #ffffff;
+  background-color: #0077b5;
+  border-color: #0077b5;
+  transition: all 0.3s ease;
+  /* transform: rotate(360deg); */
+  box-shadow: 0 4px 8px rgba(0, 119, 181, 0.3);
+}
+
+/* Media queries for responsive design */
+@media screen and (max-width: 768px) {
+  .team-card {
+    max-width: 100%;
+  }
+  
+  .team-card-content {
+    padding: 1.2rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .team-card-image {
+    padding-bottom: 66.67%; /* Aspect ratio 3:2 for mobile */
+  }
+  
+  .team-card {
+    max-width: 100%;
+  }
+}

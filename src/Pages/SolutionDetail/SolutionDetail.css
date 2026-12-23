@@ -1,0 +1,233 @@
+.solution-detail-page {
+  background: #070f2f;
+  color: #ffffff;
+}
+
+.solution-detail-hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.solution-detail-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(2, 9, 24, 0.82) 0%, rgba(2, 9, 24, 0.56) 42%, rgba(2, 9, 24, 0.24) 100%),
+    radial-gradient(circle at 15% 55%, rgba(0, 0, 0, 0.48) 0%, rgba(0, 0, 0, 0) 62%);
+}
+
+.solution-detail-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1320px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0.5rem 2.5rem 0rem;
+}
+
+.solution-detail-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 2rem;
+  margin-bottom: 3rem;
+  margin-top: 5rem;
+  color: rgba(240, 247, 255, 0.96);
+}
+
+.solution-detail-breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.solution-detail-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.solution-detail-label {
+  margin: 0;
+  font-size: 2rem;
+  color: rgba(241, 244, 249, 0.92);
+}
+
+.solution-detail-content h1 {
+  margin: 0.65rem 0 1.2rem;
+  max-width: 760px;
+  font-size: clamp(2.6rem, 4vw, 5.4rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.solution-detail-description {
+  margin: 0;
+  max-width: 830px;
+  font-size: clamp(1rem, 1.8vw, 2rem);
+  line-height: 1.65;
+  color: rgba(233, 241, 255, 0.94);
+}
+
+.solution-detail-actions {
+  margin-top: 4.4rem;
+}
+
+.solution-detail-read-more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.82rem 1.8rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.62);
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+  transition: all 0.4s ease;
+}
+
+.solution-detail-read-more:hover {
+  /* transform: translateY(-2px); */
+  transform: scale(1.08);
+  background: rgb(17, 12, 119);
+  filter: drop-shadow(0 0 1px rgb(255, 255, 255));
+}
+
+.solution-detail-read-more:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.95);
+  outline-offset: 3px;
+}
+
+.section-loading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  background-color: #f8f9fa;
+  color: #666;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  margin: 2rem;
+  text-align: center;
+}
+
+.loading-pulse {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00377d, #0058cb);
+  margin-bottom: 15px;
+  animation: pulse-scale 1.5s infinite ease-in-out;
+}
+
+@keyframes pulse-scale {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.6;
+  }
+
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(0.6);
+    opacity: 0.6;
+  }
+}
+
+.sticky-get-in-touch-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: linear-gradient(135deg, #003b89, #0058cb);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 5px 20px rgba(4, 60, 136, 0.5);
+  z-index: 999;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.95rem;
+}
+
+.sticky-get-in-touch-btn:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 8px 25px rgba(4, 60, 136, 0.7);
+}
+
+@media (max-width: 768px) {
+  .solution-detail-content {
+    padding: 7.5rem 1.2rem 3.5rem;
+  }
+
+  .solution-detail-breadcrumb {
+    margin-bottom: 3.6rem;
+    font-size: 0.96rem;
+  }
+
+  .solution-detail-label {
+    font-size: 1.55rem;
+  }
+
+  .sticky-get-in-touch-btn {
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .solution-detail-description {
+    font-size: 1rem;
+  }
+
+  .sticky-get-in-touch-btn {
+    bottom: 14px;
+    right: 14px;
+    padding: 10px 15px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .solution-detail-hero {
+    min-height: 82vh;
+  }
+
+  .solution-detail-content {
+    padding-top: 6rem;
+  }
+
+  .solution-detail-actions {
+    margin-top: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .solution-detail-hero {
+    min-height: 78vh;
+  }
+
+  .solution-detail-content {
+    padding: 5.5rem 1rem 3rem;
+  }
+
+  .solution-detail-label {
+    font-size: 1.2rem;
+  }
+
+  .solution-detail-read-more {
+    width: 100%;
+  }
+}

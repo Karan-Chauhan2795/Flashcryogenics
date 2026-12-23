@@ -1,0 +1,21 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+img,
+svg,
+video {
+    max-width: 100%;
+}
+
+.main {
+    background-color: #f4f4f4;
+    min-height: 100vh;
+    overflow-x: hidden;
+}

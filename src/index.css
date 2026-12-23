@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+
+:root{
+    --cobalt: #0452bb;
+    --blue-whale: #04244c;
+    --congress-blue-1: #043c88;
+    --congress-blue-2: #043c94;
+    --catalina-blue-1: #043478;
+    --catalina-blue-2: #042e67;
+    --green-vogue-1: #042c59;
+    --green-vogue-2: #042454;
+    --downriver: #08244c;
+    --app-card-bg: #ffffff;
+    --app-card-hover-bg: #042c59;
+    --app-card-text: #161b23;
+    --app-card-hover-text: #f4f7fb;
+    --app-link-hover: #ff7b00;
+}
+
+/* Global card theme */
+:is(
+  .team-card,
+  .achievement-card,
+  .product-card,
+  .info-card,
+  .member-card,
+  .feature-card,
+  .service-card,
+  .value-card,
+  .testimonial-card,
+  .why-card,
+  .related-product-card,
+  .application-card,
+  .cryo-spotlight-card,
+  .value-offerings-gallery-card
+) {
+  background-color: var(--app-card-bg) !important;
+  color: var(--app-card-text);
+  transition: background-color 0.28s ease, color 0.28s ease, box-shadow 0.28s ease, transform 0.28s ease;
+}
+
+:is(
+  .team-card,
+  .achievement-card,
+  .product-card,
+  .info-card,
+  .member-card,
+  .feature-card,
+  .service-card,
+  .value-card,
+  .testimonial-card,
+  .why-card,
+  .related-product-card,
+  .application-card,
+  .cryo-spotlight-card,
+  .value-offerings-gallery-card
+):hover {
+  background-color: var(--app-card-hover-bg) !important;
+  color: var(--app-card-hover-text);
+}
+
+:is(
+  .team-card,
+  .achievement-card,
+  .product-card,
+  .info-card,
+  .member-card,
+  .feature-card,
+  .service-card,
+  .value-card,
+  .testimonial-card,
+  .why-card,
+  .related-product-card,
+  .application-card,
+  .cryo-spotlight-card,
+  .value-offerings-gallery-card
+):hover :is(h1, h2, h3, h4, h5, h6, p, span, li, small) {
+  color: var(--app-card-hover-text) !important;
+}
+
+/* Link behavior on cards */
+:is(
+  .team-card,
+  .achievement-card,
+  .product-card,
+  .info-card,
+  .member-card,
+  .feature-card,
+  .service-card,
+  .value-card,
+  .testimonial-card,
+  .why-card,
+  .related-product-card,
+  .application-card,
+  .cryo-spotlight-card,
+  .value-offerings-gallery-card
+) a {
+  color: inherit;
+  transition: color 0.25s ease;
+}
+
+:is(
+  .team-card,
+  .achievement-card,
+  .product-card,
+  .info-card,
+  .member-card,
+  .feature-card,
+  .service-card,
+  .value-card,
+  .testimonial-card,
+  .why-card,
+  .related-product-card,
+  .application-card,
+  .cryo-spotlight-card,
+  .value-offerings-gallery-card
+) a:hover {
+  color: var(--app-link-hover) !important;
+}
